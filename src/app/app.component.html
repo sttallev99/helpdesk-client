@@ -26,3 +26,7 @@
 <main class="container">
   <router-outlet />
 </main>
+
+@if (auth.user()?.email === demoCustomerEmail) {
+  <elevenlabs-convai agent-id="agent_9601m8rn2hn2fk4bjn3mf7rtw65x"></elevenlabs-convai>
+}
